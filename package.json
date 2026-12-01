@@ -1,0 +1,72 @@
+{
+  "name": "nitro-screen-choreography",
+  "version": "0.0.1-alpha.0",
+  "description": "Choreographed multi-element shared transitions for NitroUI",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "keywords": [
+    "nitro-ui",
+    "nitro",
+    "screen-choreography",
+    "shared-element",
+    "shared-transition",
+    "screen-transition",
+    "transition",
+    "animation",
+    "ios",
+    "android",
+    "react"
+  ],
+  "author": "MazurDorian <mazur.dorian15@gmail.com> (https://github.com/DorianMazur)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DorianMazur/nitro-screen-choreography.git"
+  },
+  "bugs": {
+    "url": "https://github.com/DorianMazur/nitro-screen-choreography/issues"
+  },
+  "homepage": "https://github.com/DorianMazur/nitro-screen-choreography#readme",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "nitro-ui-renderer": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "nitro-ui-renderer": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "react": "^19.2.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false
+}
